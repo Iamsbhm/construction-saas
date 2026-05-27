@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Meta Tags -->
+  <title>BuildIQ — Construction Project Management Software | #1 SaaS for US Contractors</title>
+  <meta name="description" content="BuildIQ is the all-in-one construction management platform that helps US contractors, builders, and construction companies track projects, manage teams, control budgets, and streamline site operations. Start your free 14-day trial today." />
+  <meta name="keywords" content="construction project management software, construction SaaS, contractor management, building project tracking, workforce management, construction budgeting, site inspection software, USA construction software" />
+  <meta name="author" content="BuildIQ Inc." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://yourusername.github.io/construction-saas/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://yourusername.github.io/construction-saas/" />
+  <meta property="og:title"       content="BuildIQ — The #1 Construction Management Platform" />
+  <meta property="og:description" content="Simplify project management, boost team collaboration, and maximize operational efficiency for your construction business." />
+  <meta property="og:image"       content="images/hero-dashboard.png" />
+  <meta name="twitter:card"       content="summary_large_image" />
+
+  <!-- Preconnect for Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Favicon (inline SVG data URI) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231E40AF'/><text y='22' x='6' font-size='18' fill='white'>🏗</text></svg>" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "BuildIQ",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web, iOS, Android",
+    "description": "All-in-one construction project management software for US contractors and builders.",
+    "offers": {
+      "@type": "Offer",
+      "price": "49",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "2847"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- ========================= ANNOUNCEMENT BAR ========================= -->
+  <div id="announcement-bar" class="announcement-bar" role="banner">
+    🎉 Limited offer: Get <strong>3 months free</strong> when you upgrade to Professional —
+    <a href="#pricing" id="ann-link">Claim Now →</a>
+    <button id="announcement-close" class="announcement-bar__close" aria-label="Close announcement">✕</button>
+  </div>
+
+  <!-- ========================= SCROLL PROGRESS ========================= -->
+  <div id="scroll-progress" class="progress-bar" role="progressbar" aria-hidden="true"></div>
+
+  <!-- ========================= NAVBAR ========================= -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="navbar__inner">
+
+        <!-- Logo -->
+        <a href="#" class="navbar__logo" aria-label="BuildIQ Home">
+          <div class="navbar__logo-icon" aria-hidden="true">🏗</div>
+          Build<span>IQ</span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <ul class="navbar__nav" role="list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#case-studies">Case Studies</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#integrations">Integrations</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+
+        <!-- Desktop Actions -->
+        <div class="navbar__actions">
+          <a href="#contact" class="btn btn--ghost btn--sm">Sign In</a>
+          <a href="#demo" class="btn btn--primary btn--sm">Schedule a Demo</a>
+        </div>
+
+        <!-- Mobile Toggle -->
+        <button
+          id="navbar-toggle"
+          class="navbar__toggle"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+          aria-controls="navbar-mobile">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="navbar-mobile" class="navbar__mobile" role="list" aria-label="Mobile navigation">
+      <a href="#features" role="listitem">Features</a>
+      <a href="#how-it-works" role="listitem">How It Works</a>
+      <a href="#case-studies" role="listitem">Case Studies</a>
+      <a href="#pricing" role="listitem">Pricing</a>
+      <a href="#integrations" role="listitem">Integrations</a>
+      <a href="#faq" role="listitem">FAQ</a>
+      <a href="#contact" role="listitem">Sign In</a>
+      <a href="#demo" class="btn btn--primary" role="listitem">Schedule a Demo</a>
+    </div>
+  </nav>
+
+  <!-- ========================= HERO ========================= -->
+  <section id="hero" class="hero" aria-label="Hero section">
+    <div class="container">
+      <div class="hero__inner">
+
+        <!-- Left: Content -->
+        <div class="hero__content">
+
+          <div class="hero__badge" aria-label="New feature announcement">
+            <span class="hero__badge-dot" aria-hidden="true"></span>
+            Trusted by 500+ US Construction Firms
+          </div>
+
+          <h1 class="hero__title">
+            Manage Every<br />
+            <span class="highlight">Construction Project</span><br />
+            <span class="highlight-accent">Smarter & Faster</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            The all-in-one platform that eliminates delays, reduces costs, and keeps your entire team aligned — from office to job site. Built specifically for US contractors.
+          </p>
+
+          <div class="hero__ctas">
+            <a href="#demo" id="hero-demo-btn" class="btn btn--primary btn--lg">
+              <i data-lucide="calendar" aria-hidden="true"></i>
+              Schedule a Demo
+            </a>
+            <a href="#pricing" id="hero-trial-btn" class="btn btn--outline btn--lg">
+              <i data-lucide="play-circle" aria-hidden="true"></i>
+              Start Free Trial
+            </a>
+          </div>
+
+          <div class="hero__social-proof">
+            <div class="hero__avatars" aria-hidden="true">
+              <div class="hero__avatar-placeholder">JD</div>
+              <div class="hero__avatar-placeholder">MK</div>
+              <div class="hero__avatar-placeholder">SR</div>
+              <div class="hero__avatar-placeholder">AL</div>
+              <div class="hero__avatar-placeholder">+</div>
+            </div>
+            <p class="hero__proof-text">
+              <strong>4,200+ teams</strong> manage their projects with BuildIQ
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Right: Visual -->
+        <div class="hero__visual">
+          <div class="hero__dashboard">
+            <img
+              src="images/hero-dashboard.png"
+              alt="BuildIQ construction project management dashboard showing project timeline, budget tracking, and team management"
+              loading="eager"
+              width="720"
+              height="480"
+            />
+          </div>
+
+          <!-- Floating Cards -->
+          <div class="hero__float-card hero__float-card--1" aria-hidden="true">
+            <div class="hero__float-card-icon hero__float-card-icon--green">✓</div>
+            <div>
+              <div class="hero__float-card-value">98.5%</div>
+              <div class="hero__float-card-label">On-time Delivery</div>
+            </div>
+          </div>
+
+          <div class="hero__float-card hero__float-card--2" aria-hidden="true">
+            <div class="hero__float-card-icon hero__float-card-icon--blue">📊</div>
+            <div>
+              <div class="hero__float-card-value">$2.4M</div>
+              <div class="hero__float-card-label">Cost Saved / Year</div>
+            </div>
+          </div>
+
+          <div class="hero__float-card hero__float-card--3" aria-hidden="true">
+            <div class="hero__float-card-icon hero__float-card-icon--amber">⚡</div>
+            <div>
+              <div class="hero__float-card-value">3× Faster</div>
+              <div class="hero__float-card-label">Report Generation</div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CLIENT LOGOS ========================= -->
+  <section class="logos" aria-label="Trusted by leading construction companies">
+    <div class="container">
+      <p class="logos__label">Trusted by Industry Leaders Across the United States</p>
+      <div class="logos__track" role="list">
+
+        <div class="logos__logo" role="listitem">
+          <div class="logos__logo-icon" style="background:#EFF6FF; color:#1E40AF;">🏢</div>
+          Turner Corp
+        </div>
+        <div class="logos__logo" role="listitem">
+          <div class="logos__logo-icon" style="background:#FFFBEB; color:#D97706;">⚙</div>
+          Bechtel Group
+        </div>
+        <div class="logos__logo" role="listitem">
+          <div class="logos__logo-icon" style="background:#D1FAE5; color:#065F46;">🏗</div>
+          Kiewit Build.
+        </div>
+        <div class="logos__logo" role="listitem">
+          <div class="logos__logo-icon" style="background:#EDE9FE; color:#7C3AED;">🔨</div>
+          PCL Construct.
+        </div>
+        <div class="logos__logo" role="listitem">
+          <div class="logos__logo-icon" style="background:#FEE2E2; color:#DC2626;">🏛</div>
+          Mortenson Co.
+        </div>
+        <div class="logos__logo" role="listitem">
+          <div class="logos__logo-icon" style="background:#CCFBF1; color:#0F766E;">🔧</div>
+          Walsh Group
+        </div>
+        <div class="logos__logo" role="listitem">
+          <div class="logos__logo-icon" style="background:#FEF3C7; color:#92400E;">🏚</div>
+          Hensel Phelps
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FEATURES ========================= -->
+  <section id="features" class="features section" aria-labelledby="features-heading">
+    <div class="container">
+
+      <div class="features__header anim-fade-up">
+        <div class="section-label">
+          <i data-lucide="layers" aria-hidden="true"></i>
+          Platform Features
+        </div>
+        <h2 id="features-heading" class="section-title">
+          Everything You Need to Run<br /><span>a Modern Construction Business</span>
+        </h2>
+        <p class="section-subtitle text-center" style="margin:0 auto;">
+          From project kickoff to final inspection — BuildIQ covers every phase of your construction workflow with powerful, easy-to-use tools.
+        </p>
+      </div>
+
+      <div class="features__grid">
+
+        <article class="feature-card anim-fade-up anim-delay-1">
+          <div class="feature-card__icon feature-card__icon--blue" aria-hidden="true">
+            <i data-lucide="bar-chart-2"></i>
+          </div>
+          <h3 class="feature-card__title">Project Tracking</h3>
+          <p class="feature-card__desc">
+            Monitor every project milestone in real time. Gantt charts, task dependencies, and automated status updates keep you ahead of schedule.
+          </p>
+          <a href="#demo" class="feature-card__link">
+            Learn more <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <article class="feature-card anim-fade-up anim-delay-2">
+          <div class="feature-card__icon feature-card__icon--green" aria-hidden="true">
+            <i data-lucide="users"></i>
+          </div>
+          <h3 class="feature-card__title">Workforce Management</h3>
+          <p class="feature-card__desc">
+            Schedule crews, track labor hours, manage certifications, and optimize workforce allocation across all your active job sites.
+          </p>
+          <a href="#demo" class="feature-card__link">
+            Learn more <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <article class="feature-card anim-fade-up anim-delay-3">
+          <div class="feature-card__icon feature-card__icon--amber" aria-hidden="true">
+            <i data-lucide="dollar-sign"></i>
+          </div>
+          <h3 class="feature-card__title">Budgeting & Cost Estimation</h3>
+          <p class="feature-card__desc">
+            Create accurate bids, track expenses vs. estimates in real time, and receive alerts before budget overruns occur.
+          </p>
+          <a href="#demo" class="feature-card__link">
+            Learn more <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <article class="feature-card anim-fade-up anim-delay-4">
+          <div class="feature-card__icon feature-card__icon--purple" aria-hidden="true">
+            <i data-lucide="truck"></i>
+          </div>
+          <h3 class="feature-card__title">Equipment Monitoring</h3>
+          <p class="feature-card__desc">
+            Track equipment location, utilization, maintenance schedules, and fuel usage across your entire fleet from one dashboard.
+          </p>
+          <a href="#demo" class="feature-card__link">
+            Learn more <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <article class="feature-card anim-fade-up anim-delay-5">
+          <div class="feature-card__icon feature-card__icon--teal" aria-hidden="true">
+            <i data-lucide="file-text"></i>
+          </div>
+          <h3 class="feature-card__title">Document Sharing</h3>
+          <p class="feature-card__desc">
+            Store, version-control, and share blueprints, permits, contracts, and RFIs. Full audit trails and permission-based access.
+          </p>
+          <a href="#demo" class="feature-card__link">
+            Learn more <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <article class="feature-card anim-fade-up anim-delay-6">
+          <div class="feature-card__icon feature-card__icon--red" aria-hidden="true">
+            <i data-lucide="activity"></i>
+          </div>
+          <h3 class="feature-card__title">Real-Time Reporting</h3>
+          <p class="feature-card__desc">
+            Auto-generate daily reports, progress summaries, safety logs, and executive dashboards. Share with stakeholders in one click.
+          </p>
+          <a href="#demo" class="feature-card__link">
+            Learn more <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <article class="feature-card anim-fade-up anim-delay-1">
+          <div class="feature-card__icon feature-card__icon--blue" aria-hidden="true">
+            <i data-lucide="calendar-days"></i>
+          </div>
+          <h3 class="feature-card__title">Smart Scheduling</h3>
+          <p class="feature-card__desc">
+            AI-assisted scheduling that accounts for weather, crew availability, and material delivery to automatically prevent conflicts.
+          </p>
+          <a href="#demo" class="feature-card__link">
+            Learn more <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <article class="feature-card anim-fade-up anim-delay-2">
+          <div class="feature-card__icon feature-card__icon--green" aria-hidden="true">
+            <i data-lucide="clipboard-check"></i>
+          </div>
+          <h3 class="feature-card__title">Site Inspection Management</h3>
+          <p class="feature-card__desc">
+            Conduct digital inspections with photo capture, punch lists, and automated deficiency reports — right from the job site.
+          </p>
+          <a href="#demo" class="feature-card__link">
+            Learn more <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <article class="feature-card anim-fade-up anim-delay-3">
+          <div class="feature-card__icon feature-card__icon--purple" aria-hidden="true">
+            <i data-lucide="cloud"></i>
+          </div>
+          <h3 class="feature-card__title">Cloud-Based Accessibility</h3>
+          <p class="feature-card__desc">
+            Access your projects from any device — desktop, tablet, or smartphone — even offline. 99.9% uptime SLA guaranteed.
+          </p>
+          <a href="#demo" class="feature-card__link">
+            Learn more <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= HOW IT WORKS ========================= -->
+  <section id="how-it-works" class="how-it-works" aria-labelledby="hiw-heading">
+    <div class="container">
+
+      <div class="how-it-works__header anim-fade-up">
+        <div class="section-label section-label--accent">
+          <i data-lucide="zap" aria-hidden="true"></i>
+          Simple Process
+        </div>
+        <h2 id="hiw-heading" class="section-title">
+          Up and Running in<br /><span>Under 24 Hours</span>
+        </h2>
+        <p class="section-subtitle" style="margin:0 auto; text-align:center;">
+          No complex setup. No IT department required. Your team will be managing projects like pros by tomorrow morning.
+        </p>
+      </div>
+
+      <div class="steps">
+
+        <div class="step anim-fade-up anim-delay-1">
+          <div class="step__num" aria-hidden="true">1</div>
+          <h3 class="step__title">Create Your Workspace</h3>
+          <p class="step__desc">
+            Sign up in 60 seconds. Import your existing projects and contacts. Invite your entire team — no limit on users.
+          </p>
+        </div>
+
+        <div class="step anim-fade-up anim-delay-3">
+          <div class="step__num" aria-hidden="true">2</div>
+          <h3 class="step__title">Set Up Your Projects</h3>
+          <p class="step__desc">
+            Add job sites, assign team members, set milestones, and upload blueprints. Use our templates to get started instantly.
+          </p>
+        </div>
+
+        <div class="step anim-fade-up anim-delay-5">
+          <div class="step__num" aria-hidden="true">3</div>
+          <h3 class="step__title">Manage & Scale</h3>
+          <p class="step__desc">
+            Track progress in real time, approve work orders, generate reports, and scale across as many projects as you need.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================= STATS ========================= -->
+  <section class="stats" aria-label="Platform performance statistics">
+    <div class="container">
+      <div class="stats__grid">
+
+        <div class="stat-item anim-fade-up">
+          <div class="stat-item__value">
+            <span data-counter="25000" data-suffix="+">0+</span>
+          </div>
+          <div class="stat-item__label">Projects Completed</div>
+        </div>
+
+        <div class="stat-item anim-fade-up anim-delay-2">
+          <div class="stat-item__value">
+            <span data-counter="40" data-suffix="%" data-prefix="$" data-decimal="false">0%</span>
+          </div>
+          <div class="stat-item__label">Average Cost Savings</div>
+        </div>
+
+        <div class="stat-item anim-fade-up anim-delay-3">
+          <div class="stat-item__value">
+            <span data-counter="99.9" data-suffix="%" data-decimal="true">0%</span>
+          </div>
+          <div class="stat-item__label">Platform Uptime SLA</div>
+        </div>
+
+        <div class="stat-item anim-fade-up anim-delay-4">
+          <div class="stat-item__value">
+            <span data-counter="4200" data-suffix="+">0+</span>
+          </div>
+          <div class="stat-item__label">Active Teams</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CASE STUDIES ========================= -->
+  <section id="case-studies" class="case-studies" aria-labelledby="cases-heading">
+    <div class="container">
+
+      <div class="case-studies__header anim-fade-up">
+        <div class="section-label">
+          <i data-lucide="award" aria-hidden="true"></i>
+          Success Stories
+        </div>
+        <h2 id="cases-heading" class="section-title">
+          Real Results from<br /><span>Real Construction Companies</span>
+        </h2>
+        <p class="section-subtitle" style="margin:0 auto; text-align:center;">
+          See how leading US contractors transformed their operations with BuildIQ.
+        </p>
+      </div>
+
+      <div class="case-studies__grid">
+
+        <article class="case-card anim-fade-up anim-delay-1">
+          <div class="case-card__top case-card__top--1" aria-hidden="true">🏙</div>
+          <div class="case-card__content">
+            <div class="case-card__tag">Commercial Construction · Texas</div>
+            <h3 class="case-card__title">Dallas High-Rise Development</h3>
+            <p class="case-card__desc">
+              Metro Build LLC used BuildIQ to coordinate 340 workers across a 52-story high-rise project, eliminating communication breakdowns and keeping the $180M project on schedule.
+            </p>
+            <div class="case-card__metrics" aria-label="Project metrics">
+              <div class="case-metric">
+                <div class="case-metric__value">35%</div>
+                <div class="case-metric__label">Less Delays</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric__value">$2.1M</div>
+                <div class="case-metric__label">Cost Saved</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric__value">52</div>
+                <div class="case-metric__label">Floors Tracked</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card anim-fade-up anim-delay-2">
+          <div class="case-card__top case-card__top--2" aria-hidden="true">🌉</div>
+          <div class="case-card__content">
+            <div class="case-card__tag">Infrastructure · California</div>
+            <h3 class="case-card__title">Bay Area Bridge Rehabilitation</h3>
+            <p class="case-card__desc">
+              Pacific Civil Engineers digitized all site inspections, compliance tracking, and equipment monitoring — reducing inspection time by 60% and achieving zero safety violations.
+            </p>
+            <div class="case-card__metrics" aria-label="Project metrics">
+              <div class="case-metric">
+                <div class="case-metric__value">60%</div>
+                <div class="case-metric__label">Faster Inspection</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric__value">0</div>
+                <div class="case-metric__label">Safety Violations</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric__value">18mo</div>
+                <div class="case-metric__label">Delivered Early</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card anim-fade-up anim-delay-3">
+          <div class="case-card__top case-card__top--3" aria-hidden="true">🏘</div>
+          <div class="case-card__content">
+            <div class="case-card__tag">Residential · Florida</div>
+            <h3 class="case-card__title">Sun Coast Housing Development</h3>
+            <p class="case-card__desc">
+              Palmetto Homes managed 85 simultaneous residential builds with BuildIQ's scheduling engine, delivering all units on time and 22% under original budget estimates.
+            </p>
+            <div class="case-card__metrics" aria-label="Project metrics">
+              <div class="case-metric">
+                <div class="case-metric__value">85</div>
+                <div class="case-metric__label">Concurrent Builds</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric__value">22%</div>
+                <div class="case-metric__label">Under Budget</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric__value">100%</div>
+                <div class="case-metric__label">On-Time</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================= TESTIMONIALS ========================= -->
+  <section id="testimonials" class="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+
+      <div class="testimonials__header anim-fade-up">
+        <div class="section-label">
+          <i data-lucide="star" aria-hidden="true"></i>
+          Customer Reviews
+        </div>
+        <h2 id="testimonials-heading" class="section-title">
+          What US Contractors<br /><span>Are Saying</span>
+        </h2>
+        <p class="section-subtitle" style="margin:0 auto; text-align:center;">
+          Rated 4.9/5 by over 2,800 construction professionals on G2, Capterra, and Google Reviews.
+        </p>
+      </div>
+
+      <div class="testimonials__grid">
+
+        <article class="testimonial-card anim-fade-up anim-delay-1">
+          <div class="testimonial-card__quote" aria-hidden="true">"</div>
+          <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+            ★★★★★
+          </div>
+          <p class="testimonial-card__text">
+            "BuildIQ completely transformed how we manage our projects. We went from drowning in spreadsheets to having everything in one place. Our project delivery rate improved by 40% in the first quarter."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" style="background: #1E40AF;" aria-hidden="true">JM</div>
+            <div>
+              <div class="testimonial-card__name">James Martinez</div>
+              <div class="testimonial-card__role">VP of Operations · Apex Construction, TX</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card testimonial-card--featured anim-fade-up anim-delay-2">
+          <div class="testimonial-card__quote" aria-hidden="true">"</div>
+          <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+            ★★★★★
+          </div>
+          <p class="testimonial-card__text">
+            "The budget tracking alone paid for itself in the first month. We caught a $380,000 cost overrun before it became a problem. BuildIQ is now non-negotiable for every project we take on."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" style="background: rgba(255,255,255,0.2);" aria-hidden="true">SR</div>
+            <div>
+              <div class="testimonial-card__name">Sarah Reynolds</div>
+              <div class="testimonial-card__role">CEO · Pacific Coast Builders, CA</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card anim-fade-up anim-delay-3">
+          <div class="testimonial-card__quote" aria-hidden="true">"</div>
+          <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+            ★★★★★
+          </div>
+          <p class="testimonial-card__text">
+            "Our site inspectors love it. Digital checklists, photo capture, instant reports — what used to take 3 hours now takes 30 minutes. The compliance tracking is outstanding."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" style="background: #059669;" aria-hidden="true">DK</div>
+            <div>
+              <div class="testimonial-card__name">David Kim</div>
+              <div class="testimonial-card__role">Project Director · Keystone Engineering, NY</div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Rating Summary -->
+      <div class="anim-fade-up" style="text-align:center; margin-top:3rem;">
+        <div style="display:inline-flex; align-items:center; gap:1rem; background:white; border:1px solid var(--color-border); border-radius:var(--radius-full); padding:0.75rem 2rem; box-shadow:var(--shadow-sm);">
+          <div style="font-size:2rem;">⭐</div>
+          <div>
+            <div style="font-size:1.5rem; font-weight:900; font-family:'Outfit',sans-serif; color:var(--color-text-primary);">4.9 / 5.0</div>
+            <div style="font-size:0.8rem; color:var(--color-text-muted);">Based on 2,847 reviews</div>
+          </div>
+          <div style="width:1px; height:40px; background:var(--color-border);"></div>
+          <div style="display:flex; gap:0.75rem; align-items:center;">
+            <div style="text-align:center;">
+              <div style="font-weight:700; font-size:0.9rem;">G2</div>
+              <div style="font-size:0.75rem; color:var(--color-text-muted);">Leader 2025</div>
+            </div>
+            <div style="text-align:center;">
+              <div style="font-weight:700; font-size:0.9rem;">Capterra</div>
+              <div style="font-size:0.75rem; color:var(--color-text-muted);">Top Rated</div>
+            </div>
+            <div style="text-align:center;">
+              <div style="font-weight:700; font-size:0.9rem;">Inc. 500</div>
+              <div style="font-size:0.75rem; color:var(--color-text-muted);">Fastest Growing</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================= PRICING ========================= -->
+  <section id="pricing" class="pricing" aria-labelledby="pricing-heading">
+    <div class="container">
+
+      <div class="pricing__header anim-fade-up">
+        <div class="section-label">
+          <i data-lucide="tag" aria-hidden="true"></i>
+          Transparent Pricing
+        </div>
+        <h2 id="pricing-heading" class="section-title">
+          Simple, Predictable<br /><span>Pricing for Every Team</span>
+        </h2>
+        <p class="section-subtitle" style="margin:0 auto; text-align:center;">
+          No hidden fees. No per-seat surprises. Cancel any time.
+        </p>
+
+        <!-- Toggle -->
+        <div class="pricing__toggle">
+          <span class="pricing__toggle-label">Monthly</span>
+          <label class="toggle-switch" aria-label="Toggle annual billing">
+            <input type="checkbox" id="pricing-toggle" />
+            <div class="toggle-track"></div>
+            <div class="toggle-thumb"></div>
+          </label>
+          <span class="pricing__toggle-label">
+            Annual
+            <span id="annual-save" class="pricing__save" style="margin-left:0.5rem; opacity:0.4;">Save 20%</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="pricing__grid">
+
+        <!-- Starter -->
+        <div class="pricing-card anim-fade-up anim-delay-1">
+          <div class="pricing-card__name">Starter</div>
+          <div class="pricing-card__price">
+            <div class="pricing-card__amount">
+              $<span data-monthly="49" data-annual="39">49</span>
+            </div>
+            <span class="pricing-card__period">/ month</span>
+          </div>
+          <p class="pricing-card__desc">
+            Perfect for small contractors and independent builders managing up to 5 active projects.
+          </p>
+          <hr class="pricing-card__divider" />
+          <ul class="pricing-card__features" aria-label="Starter plan features">
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Up to 5 active projects
+            </li>
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Unlimited team members
+            </li>
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Project tracking &amp; Gantt charts
+            </li>
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Document storage (50GB)
+            </li>
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Mobile app access
+            </li>
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Email support
+            </li>
+          </ul>
+          <a href="#demo" id="plan-starter-btn" class="btn btn--outline" style="width:100%; justify-content:center;">
+            Start Free Trial
+          </a>
+        </div>
+
+        <!-- Professional (Featured) -->
+        <div class="pricing-card pricing-card--featured anim-fade-up anim-delay-2">
+          <div class="pricing-card__badge">Most Popular</div>
+          <div class="pricing-card__name">Professional</div>
+          <div class="pricing-card__price">
+            <div class="pricing-card__amount" style="color:white;">
+              $<span data-monthly="149" data-annual="119" style="color:white;">149</span>
+            </div>
+            <span class="pricing-card__period">/ month</span>
+          </div>
+          <p class="pricing-card__desc">
+            Ideal for mid-size contractors managing multiple complex projects with large teams.
+          </p>
+          <hr class="pricing-card__divider" />
+          <ul class="pricing-card__features" aria-label="Professional plan features">
+            <li class="pricing-card__feature" style="color:rgba(255,255,255,0.9)">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Unlimited projects
+            </li>
+            <li class="pricing-card__feature" style="color:rgba(255,255,255,0.9)">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Advanced budget tracking
+            </li>
+            <li class="pricing-card__feature" style="color:rgba(255,255,255,0.9)">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Equipment monitoring
+            </li>
+            <li class="pricing-card__feature" style="color:rgba(255,255,255,0.9)">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Site inspection tools
+            </li>
+            <li class="pricing-card__feature" style="color:rgba(255,255,255,0.9)">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Accounting integrations
+            </li>
+            <li class="pricing-card__feature" style="color:rgba(255,255,255,0.9)">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Priority phone &amp; chat support
+            </li>
+            <li class="pricing-card__feature" style="color:rgba(255,255,255,0.9)">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Document storage (500GB)
+            </li>
+          </ul>
+          <a href="#demo" id="plan-pro-btn" class="btn btn--accent" style="width:100%; justify-content:center;">
+            Start Free Trial
+          </a>
+        </div>
+
+        <!-- Enterprise -->
+        <div class="pricing-card anim-fade-up anim-delay-3">
+          <div class="pricing-card__name">Enterprise</div>
+          <div class="pricing-card__price">
+            <div class="pricing-card__amount">Custom</div>
+          </div>
+          <p class="pricing-card__desc">
+            Built for large construction companies and national contractors with enterprise-grade needs.
+          </p>
+          <hr class="pricing-card__divider" />
+          <ul class="pricing-card__features" aria-label="Enterprise plan features">
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Everything in Professional
+            </li>
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Custom ERP integration
+            </li>
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              White-label option
+            </li>
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Dedicated account manager
+            </li>
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              SOC 2 Type II compliance
+            </li>
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              24/7 priority support + SLA
+            </li>
+            <li class="pricing-card__feature">
+              <span class="pricing-card__feature-icon" aria-hidden="true">✓</span>
+              Unlimited storage
+            </li>
+          </ul>
+          <a href="#demo" id="plan-enterprise-btn" class="btn btn--primary" style="width:100%; justify-content:center;">
+            Contact Sales
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Trust note -->
+      <p class="text-center anim-fade-up" style="margin-top:2rem; color:var(--color-text-muted); font-size:0.875rem;">
+        ✓ 14-day free trial &nbsp;·&nbsp; ✓ No credit card required &nbsp;·&nbsp; ✓ Cancel anytime &nbsp;·&nbsp; ✓ GDPR &amp; CCPA compliant
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ========================= INTEGRATIONS ========================= -->
+  <section id="integrations" class="integrations" aria-labelledby="integrations-heading">
+    <div class="container">
+
+      <div class="integrations__header anim-fade-up">
+        <div class="section-label">
+          <i data-lucide="plug" aria-hidden="true"></i>
+          Integrations
+        </div>
+        <h2 id="integrations-heading" class="section-title">
+          Connects With the Tools<br /><span>You Already Use</span>
+        </h2>
+        <p class="section-subtitle" style="margin:0 auto; text-align:center;">
+          Seamlessly integrate BuildIQ with your accounting, ERP, HR, and communication tools.
+        </p>
+      </div>
+
+      <div class="integrations__grid">
+
+        <div class="integration-card anim-fade-up anim-delay-1">
+          <div class="integration-card__icon" aria-hidden="true">💚</div>
+          <div class="integration-card__name">QuickBooks</div>
+          <div class="integration-card__type">Accounting</div>
+        </div>
+
+        <div class="integration-card anim-fade-up anim-delay-2">
+          <div class="integration-card__icon" aria-hidden="true">🔵</div>
+          <div class="integration-card__name">Sage 300</div>
+          <div class="integration-card__type">ERP / Accounting</div>
+        </div>
+
+        <div class="integration-card anim-fade-up anim-delay-3">
+          <div class="integration-card__icon" aria-hidden="true">🟠</div>
+          <div class="integration-card__name">Procore</div>
+          <div class="integration-card__type">Construction Mgmt</div>
+        </div>
+
+        <div class="integration-card anim-fade-up anim-delay-4">
+          <div class="integration-card__icon" aria-hidden="true">🟡</div>
+          <div class="integration-card__name">SAP S/4HANA</div>
+          <div class="integration-card__type">Enterprise ERP</div>
+        </div>
+
+        <div class="integration-card anim-fade-up anim-delay-1">
+          <div class="integration-card__icon" aria-hidden="true">🟣</div>
+          <div class="integration-card__name">Microsoft 365</div>
+          <div class="integration-card__type">Productivity Suite</div>
+        </div>
+
+        <div class="integration-card anim-fade-up anim-delay-2">
+          <div class="integration-card__icon" aria-hidden="true">📊</div>
+          <div class="integration-card__name">Autodesk BIM</div>
+          <div class="integration-card__type">3D Modeling</div>
+        </div>
+
+        <div class="integration-card anim-fade-up anim-delay-3">
+          <div class="integration-card__icon" aria-hidden="true">💬</div>
+          <div class="integration-card__name">Slack</div>
+          <div class="integration-card__type">Team Communication</div>
+        </div>
+
+        <div class="integration-card anim-fade-up anim-delay-4">
+          <div class="integration-card__icon" aria-hidden="true">🔗</div>
+          <div class="integration-card__name">Zapier / API</div>
+          <div class="integration-card__type">Custom Integrations</div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================= SECURITY ========================= -->
+  <section id="security" class="security" aria-labelledby="security-heading">
+    <div class="container">
+      <div class="security__inner">
+
+        <!-- Left: Content -->
+        <div class="security__content anim-fade-up">
+          <div class="section-label">
+            <i data-lucide="shield-check" aria-hidden="true"></i>
+            Security &amp; Compliance
+          </div>
+          <h2 id="security-heading" class="section-title">
+            Enterprise-Grade Security<br />You Can <span>Trust</span>
+          </h2>
+          <p class="section-subtitle">
+            Your project data, financial records, and documents are protected with the same security standards used by major US banks and government agencies.
+          </p>
+
+          <div class="security__badges" aria-label="Security certifications">
+            <div class="security-badge">
+              <div class="security-badge__icon" aria-hidden="true">🔒</div>
+              <div class="security-badge__name">SOC 2 Type II</div>
+              <div class="security-badge__desc">Certified</div>
+            </div>
+            <div class="security-badge">
+              <div class="security-badge__icon" aria-hidden="true">🛡</div>
+              <div class="security-badge__name">256-bit AES</div>
+              <div class="security-badge__desc">Encryption</div>
+            </div>
+            <div class="security-badge">
+              <div class="security-badge__icon" aria-hidden="true">✅</div>
+              <div class="security-badge__name">CCPA / GDPR</div>
+              <div class="security-badge__desc">Compliant</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Feature List -->
+        <div class="security__features anim-fade-up anim-delay-2">
+
+          <div class="security__feature">
+            <div class="security__feature-icon" aria-hidden="true">
+              <i data-lucide="database"></i>
+            </div>
+            <div>
+              <h3 class="security__feature-title">Automatic Data Backup</h3>
+              <p class="security__feature-desc">
+                Hourly backups with 30-day recovery window. Your data is replicated across 3 US data centers.
+              </p>
+            </div>
+          </div>
+
+          <div class="security__feature">
+            <div class="security__feature-icon" aria-hidden="true">
+              <i data-lucide="users"></i>
+            </div>
+            <div>
+              <h3 class="security__feature-title">Role-Based Access Control</h3>
+              <p class="security__feature-desc">
+                Fine-grained permissions for every team member. Control who sees what across all projects and documents.
+              </p>
+            </div>
+          </div>
+
+          <div class="security__feature">
+            <div class="security__feature-icon" aria-hidden="true">
+              <i data-lucide="monitor"></i>
+            </div>
+            <div>
+              <h3 class="security__feature-title">24/7 Security Monitoring</h3>
+              <p class="security__feature-desc">
+                Real-time threat detection, intrusion prevention, and automatic security incident response.
+              </p>
+            </div>
+          </div>
+
+          <div class="security__feature">
+            <div class="security__feature-icon" aria-hidden="true">
+              <i data-lucide="key"></i>
+            </div>
+            <div>
+              <h3 class="security__feature-title">Single Sign-On (SSO)</h3>
+              <p class="security__feature-desc">
+                Integrate with your existing identity provider (Okta, Azure AD, Google) for seamless, secure authentication.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= MOBILE APP ========================= -->
+  <section style="padding:6rem 0; background:var(--color-surface);" aria-labelledby="mobile-heading">
+    <div class="container">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center;">
+
+        <div class="anim-fade-up">
+          <div class="section-label">
+            <i data-lucide="smartphone" aria-hidden="true"></i>
+            Mobile App
+          </div>
+          <h2 id="mobile-heading" class="section-title">
+            Manage Projects<br />From <span>Anywhere</span>
+          </h2>
+          <p class="section-subtitle" style="margin-bottom:2rem;">
+            The BuildIQ mobile app puts your entire project management suite in your pocket. Works offline on the job site, syncs when you're back online.
+          </p>
+          <ul style="display:flex; flex-direction:column; gap:1rem; margin-bottom:2rem;">
+            <li style="display:flex; align-items:center; gap:0.75rem; color:var(--color-text-secondary);">
+              <span style="width:24px;height:24px;background:var(--color-success-light);color:var(--color-success);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span>
+              Submit daily reports and photo logs from the site
+            </li>
+            <li style="display:flex; align-items:center; gap:0.75rem; color:var(--color-text-secondary);">
+              <span style="width:24px;height:24px;background:var(--color-success-light);color:var(--color-success);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span>
+              Real-time push notifications for RFIs and approvals
+            </li>
+            <li style="display:flex; align-items:center; gap:0.75rem; color:var(--color-text-secondary);">
+              <span style="width:24px;height:24px;background:var(--color-success-light);color:var(--color-success);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span>
+              Digital punch lists and safety checklists
+            </li>
+            <li style="display:flex; align-items:center; gap:0.75rem; color:var(--color-text-secondary);">
+              <span style="width:24px;height:24px;background:var(--color-success-light);color:var(--color-success);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span>
+              Offline mode — works without internet
+            </li>
+          </ul>
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <a href="#demo" class="btn btn--primary">
+              <i data-lucide="apple" aria-hidden="true"></i>
+              App Store
+            </a>
+            <a href="#demo" class="btn btn--outline">
+              <i data-lucide="smartphone" aria-hidden="true"></i>
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <div class="anim-fade-up anim-delay-2">
+          <img
+            src="images/mobile-mockup.png"
+            alt="BuildIQ mobile app showing project list, site inspection, and team communication screens"
+            style="border-radius:var(--radius-xl); box-shadow:var(--shadow-xl);"
+            loading="lazy"
+          />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FAQ ========================= -->
+  <section id="faq" class="faq" aria-labelledby="faq-heading">
+    <div class="container">
+
+      <div class="faq__header anim-fade-up">
+        <div class="section-label">
+          <i data-lucide="help-circle" aria-hidden="true"></i>
+          FAQ
+        </div>
+        <h2 id="faq-heading" class="section-title">
+          Frequently Asked<br /><span>Questions</span>
+        </h2>
+        <p class="section-subtitle" style="margin:0 auto; text-align:center;">
+          Got questions? We've got answers. Or reach out to our team at support@buildiq.io
+        </p>
+      </div>
+
+      <div class="faq__list" role="list">
+
+        <div class="faq__item" role="listitem">
+          <div class="faq__question" role="button" tabindex="0" aria-expanded="false">
+            How long does it take to get started with BuildIQ?
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </div>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              Most teams are fully operational within 24 hours. We provide a guided onboarding process, pre-built templates for common construction project types, and a dedicated onboarding specialist for Professional and Enterprise plans. Our average setup time is just 4.5 hours from signup to running your first project.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" role="listitem">
+          <div class="faq__question" role="button" tabindex="0" aria-expanded="false">
+            Can I import data from my existing project management tools?
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </div>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              Yes! BuildIQ supports data import from Excel, CSV, Procore, Microsoft Project, and 20+ other platforms. Our migration team will help you move your existing project data, contacts, documents, and budget sheets at no additional cost.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" role="listitem">
+          <div class="faq__question" role="button" tabindex="0" aria-expanded="false">
+            Is there a limit on team members or users?
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </div>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              No — all BuildIQ plans include unlimited team members. We don't charge per seat. You can add foremen, subcontractors, clients, and office staff to your projects without worrying about user count. You only pay based on the number of active projects.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" role="listitem">
+          <div class="faq__question" role="button" tabindex="0" aria-expanded="false">
+            How does the mobile app work offline on job sites?
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </div>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              BuildIQ's mobile app stores a local copy of your project data when you're connected. On site without internet, you can submit daily reports, take photos, update task statuses, and complete inspection checklists. Everything syncs automatically the moment connectivity is restored.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" role="listitem">
+          <div class="faq__question" role="button" tabindex="0" aria-expanded="false">
+            Does BuildIQ integrate with QuickBooks and Sage?
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </div>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              Yes! BuildIQ has native integrations with QuickBooks Online, QuickBooks Desktop, Sage 300 Construction, and Sage Intacct. Invoices, purchase orders, and cost codes sync in real time between BuildIQ and your accounting software — eliminating double data entry.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" role="listitem">
+          <div class="faq__question" role="button" tabindex="0" aria-expanded="false">
+            What kind of customer support does BuildIQ provide?
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </div>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              Starter plans include email support with 24-hour response times. Professional plans include priority chat and phone support (Mon-Fri, 7am-7pm EST). Enterprise plans receive 24/7 dedicated support with a named account manager and guaranteed 1-hour response SLA.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" role="listitem">
+          <div class="faq__question" role="button" tabindex="0" aria-expanded="false">
+            Is my data secure and backed up?
+            <span class="faq__icon" aria-hidden="true">+</span>
+          </div>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              Absolutely. BuildIQ is SOC 2 Type II certified and uses 256-bit AES encryption for all data at rest and in transit. We perform hourly automated backups with a 30-day recovery window, replicated across three US-based data centers. We're also fully CCPA and GDPR compliant.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================= FINAL CTA ========================= -->
+  <section id="demo" class="cta-banner" aria-labelledby="cta-heading">
+    <div class="container">
+      <div class="cta-banner__inner">
+
+        <div class="section-label section-label--accent" style="margin:0 auto var(--space-6);">
+          <i data-lucide="rocket" aria-hidden="true"></i>
+          Get Started Today
+        </div>
+
+        <h2 id="cta-heading" class="cta-banner__title">
+          Ready to Build <span>Smarter?</span><br />
+          Start Your Free Trial Today
+        </h2>
+
+        <p class="cta-banner__subtitle">
+          Join 4,200+ US construction teams who have already transformed their operations. No credit card required.
+        </p>
+
+        <div class="cta-banner__actions">
+          <a href="#pricing" id="cta-trial-btn" class="btn btn--accent btn--lg">
+            <i data-lucide="play-circle" aria-hidden="true"></i>
+            Start Free 14-Day Trial
+          </a>
+          <a href="#contact" id="cta-demo-btn" class="btn btn--white btn--lg">
+            <i data-lucide="calendar" aria-hidden="true"></i>
+            Schedule a Live Demo
+          </a>
+        </div>
+
+        <p class="cta-banner__note">
+          ✓ Free 14-day trial &nbsp; · &nbsp; ✓ No credit card needed &nbsp; · &nbsp; ✓ Cancel anytime &nbsp; · &nbsp; ✓ 24/7 onboarding support
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer id="contact" class="footer" role="contentinfo" aria-label="Site footer">
+    <div class="container">
+
+      <div class="footer__grid">
+
+        <!-- Brand Column -->
+        <div>
+          <div class="footer__brand-logo" aria-label="BuildIQ">
+            <div class="footer__brand-logo-icon" aria-hidden="true">🏗</div>
+            Build<span style="color:var(--color-accent);">IQ</span>
+          </div>
+          <p class="footer__brand-desc">
+            The all-in-one construction management platform trusted by 4,200+ US contractors and builders to deliver projects on time and on budget.
+          </p>
+          <div class="footer__social" aria-label="Social media links">
+            <a href="#" class="footer__social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="footer__social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">▶</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">f</a>
+          </div>
+        </div>
+
+        <!-- Product Links -->
+        <nav aria-label="Product links">
+          <div class="footer__col-title">Product</div>
+          <ul class="footer__links" role="list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#integrations">Integrations</a></li>
+            <li><a href="#security">Security</a></li>
+            <li><a href="#demo">Schedule Demo</a></li>
+            <li><a href="#demo">Start Free Trial</a></li>
+          </ul>
+        </nav>
+
+        <!-- Company Links -->
+        <nav aria-label="Company links">
+          <div class="footer__col-title">Company</div>
+          <ul class="footer__links" role="list">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#case-studies">Case Studies</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Press Kit</a></li>
+            <li><a href="#">Partners</a></li>
+          </ul>
+        </nav>
+
+        <!-- Support Links -->
+        <nav aria-label="Support links">
+          <div class="footer__col-title">Support</div>
+          <ul class="footer__links" role="list">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#">System Status</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">training@buildiq.io</a></li>
+            <li><a href="tel:+18005551234">1-800-555-1234</a></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <hr class="footer__divider" />
+
+      <div class="footer__bottom">
+        <div class="footer__copyright">
+          © 2025 BuildIQ Inc. All rights reserved. Made with ❤️ in the USA.
+        </div>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ========================= BACK TO TOP ========================= -->
+  <button id="back-to-top" class="back-to-top" aria-label="Scroll back to top">
+    <i data-lucide="chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ========================= COOKIE BANNER ========================= -->
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent" aria-live="polite">
+    <div class="cookie-banner__text">
+      🍪 We use cookies to improve your experience and analyze site performance. 
+      <a href="#" style="color:var(--color-accent-light); text-decoration:underline;">Learn more</a>
+    </div>
+    <div class="cookie-banner__actions">
+      <button id="cookie-decline" class="btn btn--ghost btn--sm" style="color:rgba(255,255,255,0.6);">Decline</button>
+      <button id="cookie-accept" class="btn btn--accent btn--sm">Accept</button>
+    </div>
+  </div>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <script src="js/main.js" defer></script>
+  <script>
+    // Initialize Lucide icons after DOM is loaded
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+      }
+    });
+  </script>
+
+</body>
+</html>
